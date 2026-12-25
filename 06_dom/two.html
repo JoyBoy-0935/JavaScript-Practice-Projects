@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function to add List elements</title>
+
+    <style>
+        body {
+            background-color: #212121;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <ul class = 'lang'>
+        <li>Java</li>
+    </ul>
+
+</body>
+
+<script>
+    
+
+    function addLang(langName) {
+        const li = document.createElement('li');
+        li.innerText = `${langName}`;
+        document.querySelector('.lang').append(li);
+    }
+    addLang('JavaScript');
+    addLang('C++');
+
+    // Optimized way:
+    function addOptLang(langName) {
+        const li = document.createElement('li');
+        li.appendChild(document.createTextNode(langName));
+        document.querySelector('.lang').append(li);
+    }
+    addOptLang('Python')
+
+
+
+</script>
+
+</html>

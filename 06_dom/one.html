@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation</title>
+
+    <style>
+        body {
+            background-color: rgba(52, 179, 137, 0);
+            color: #ffff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 id = "heading" class = "title">DOM Manipulation.</h1>
+        <p class="lorem">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+    </div>
+
+</body>
+
+
+
+
+<script>
+    
+// JavaScript DOM:
+
+const head = document.getElementById('heading');
+console.log(head);
+
+document.getElementById('heading').getAttribute('id');  // returns the value of the key.
+document.getElementById('heading').id;  // otherwise.
+
+document.getElementById('heading').getAttribute('class');  // returns the value of the key.
+document.getElementById('heading').className;  // otherwise.
+
+document.getElementById('heading').setAttribute('class', 'test') // Overwrites the original attribute.
+document.getElementById('heading').setAttribute('class', 'title test') // do this instead.
+
+document.body.style.backgroundColor = "#212121"; // background changed through Js.
+head.style.padding = "15px"; // background changed through Js.
+head.style.backgroundColor = "green"; // background changed through Js.
+
+/*
+Concept of $0: Can temporarily alter any selected element in the browser using it.
+    
+    example: $0.style.backgroundColor = "green"
+*/
+
+
+/* 
+    querySelectorAll: returns Nodelist.
+    getElementsByClassName: returns HTML Collections.
+
+    You can use forEach on the Nodelist but cannot use it on the HTML Collections.
+
+    Convert the HTML Collection into array by us Array.from(nameOfCollection) -> and then use methods like map, reduce, filter, forEach and all...
+*/
+</script>
+
+</html>
