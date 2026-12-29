@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html events</title>
+</head>
+<body>
+        <!-- <button onclick="alert('mein hu alert...')">Alert</button> 
+            Wrong approach: produces problem during scaling of your work-->
+        <button>Alert</button>
+</body>
+<script>
+    const btn = document.querySelector('button');
+
+    // btn.onclick = () => {
+    //     alert('mein hu alert');  // NOT GOOD: Because this approach gives less features.
+    // }
+    
+
+    // Earlier :
+        // j-Query (js framework)
+        // attachEvent() (method) were used.
+
+    /*
+    Imp Things in event object(e):
+        type, timestamp, preventDefault,
+        target, toElement, srcElement, currTarget,
+        clientX, clientY, screenX, screenY,
+        altKey, ctrlKey, shiftKey, keyCode
+    */    
+
+    // Best Approach:
+    btn.addEventListener('click', (e) => {
+        
+        e.stopPropagation(); // Stops the bubbling of the event.
+
+    }, false); // false is the default -> event bubbling. => (down to top element.)
+               // true -> event Capturing -> event capturing => (opposite of bubbling top to bottom element.) 
+</script>
+</html>

@@ -11,7 +11,7 @@ let myDate = new Date();
 // console.log(myDate.toISOString())
 // console.log(myDate.toJSON())
 
-let birthDate = new Date(2007 , 3 , 5 , 2 , 30) // FORMAT: (yyyy , mm(0 - 11) , dd , hr , min)
+let birthDate = new Date(2007 , 3 , 5 , 14 , 30) // FORMAT: (yyyy , mm(0 - 11) , dd , hr , min)
 let anotherDate = new Date("2029-4-5") // PTR: the order of month here starts from 1-12.
 let anotherAnotherDate = new Date("04-05-2007")
 // console.log(birthDate.toLocaleString());
