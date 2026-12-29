@@ -1,6 +1,6 @@
 // JavaScript Execution context: it explains how javascript executes your code.
 
-// Execution context: is the environment where the js code is executed. Whenever js code runs it creates an execution environment.
+// Execution context: is the environment where the js code is executed. Whenever js code runs, it creates an execution environment.
 
 /* Types of Execution context: 
     1. Global Execution context: created when js starts executing. this keyword refers to the gec.
@@ -15,7 +15,7 @@
 
     (value stored at the time of creation)->
         variable -> undefined.
-        funtion -> definition.
+        function -> definition.
 
 
     2. Code Execution phase: js executes the code line by line.

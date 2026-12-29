@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setInterval</title>
+</head>
+<body>
+
+    <button class="start">START</button>
+    <button class="stop">STOP</button>
+    
+</body>
+    <script>
+        const start = document.querySelector('.start');
+        const stop = document.querySelector('.stop');
+
+        const sayDate = function (str) {
+            console.log(str + Date.now());
+        }
+
+        let logging = null;
+
+        start.addEventListener('click', function() {
+            if(logging === null) {      // Prevents from creating multiple setIntervals.
+                logging = setInterval(sayDate, 1000, 'argument');  // Starts immediately.
+            }
+            console.log('STARTED');
+        })
+
+        stop.addEventListener('click', function() {
+            clearInterval(logging);
+            logging = null;
+            console.log('STOPPED');
+        })
+    </script>
+</html>
